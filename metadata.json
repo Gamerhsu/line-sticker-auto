@@ -1,0 +1,5 @@
+{
+  "name": "LINE 貼圖自動化助手 v2.1 韓系增強版",
+  "description": "An automated tool for LINE sticker creators to bridge the gap between AI generation and the LINE Creators Market. Features grid slicing, smart background removal, and compliant packaging.",
+  "requestFramePermissions": []
+}
