@@ -407,12 +407,12 @@ const ImageWorkspace: React.FC<ImageWorkspaceProps> = ({ initialGridConfig, stic
   }
 
   return (
-    <div className="flex flex-col lg:flex-row gap-6 h-[calc(100vh-140px)] min-h-[600px]">
+    <div className="flex flex-col lg:flex-row gap-6 lg:h-[calc(100vh-140px)] min-h-[600px]">
         {/* === Sidebar (Controls) === */}
-        <div className="lg:w-80 flex-shrink-0 flex flex-col gap-4 overflow-y-auto pr-2 custom-scrollbar pb-10">
+        <div className="lg:w-80 w-full flex-shrink-0 flex flex-col gap-4 lg:overflow-y-auto pr-2 custom-scrollbar pb-10 lg:min-h-0">
             
             {/* 1. View Control */}
-            <div className="bg-slate-900 p-4 rounded-xl border border-slate-800 shadow-lg">
+            <div className="bg-slate-900 p-4 rounded-xl border border-slate-800 shadow-lg flex-shrink-0">
                 <h3 className="text-xs font-bold text-yellow-400 uppercase mb-3 flex items-center gap-2 font-mono tracking-wider">
                     <Layers className="w-4 h-4" /> 檢視模式 (View)
                 </h3>
@@ -440,7 +440,7 @@ const ImageWorkspace: React.FC<ImageWorkspaceProps> = ({ initialGridConfig, stic
             </div>
 
             {/* 2. Grid & Slice Settings */}
-            <div className="bg-slate-900 p-4 rounded-xl border border-slate-800 shadow-lg">
+            <div className="bg-slate-900 p-4 rounded-xl border border-slate-800 shadow-lg flex-shrink-0">
                  <h3 className="text-xs font-bold text-yellow-400 uppercase mb-3 flex items-center gap-2 font-mono tracking-wider">
                     <Scissors className="w-4 h-4" /> 裁切設定 (Slice)
                 </h3>
@@ -482,7 +482,7 @@ const ImageWorkspace: React.FC<ImageWorkspaceProps> = ({ initialGridConfig, stic
             </div>
 
             {/* 3. Smart BG Removal */}
-            <div className="bg-slate-900 p-4 rounded-xl border border-slate-800 shadow-lg relative overflow-hidden">
+            <div className="bg-slate-900 p-4 rounded-xl border border-slate-800 shadow-lg relative overflow-hidden flex-shrink-0">
                 <div className="absolute top-0 right-0 w-20 h-20 bg-yellow-400/5 blur-[50px] pointer-events-none"></div>
                 <h3 className="text-xs font-bold text-yellow-400 uppercase mb-3 flex items-center gap-2 font-mono tracking-wider">
                     <Settings2 className="w-4 h-4" /> 影像處理 (Processing)
@@ -552,7 +552,7 @@ const ImageWorkspace: React.FC<ImageWorkspaceProps> = ({ initialGridConfig, stic
             </div>
 
             {/* 4. Export Actions */}
-            <div className="bg-slate-900 border border-slate-800 p-4 rounded-xl shadow-lg mt-auto">
+            <div className="bg-slate-900 border border-slate-800 p-4 rounded-xl shadow-lg flex-shrink-0">
                 <h3 className="text-xs font-bold text-yellow-400 uppercase mb-3 flex items-center gap-2 font-mono tracking-wider">
                     <Download className="w-4 h-4" /> 匯出貼圖包 (Export)
                 </h3>

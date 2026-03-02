@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1EbyNi-vpeX1LO2KtjEObP-KAueXLTQ_0
+View your app in AI Studio: https://ai.studio/apps/388fbc4e-8c56-45a6-89b4-402084bb2b53
 
 ## Run Locally
 
@@ -18,4 +18,3 @@ View your app in AI Studio: https://ai.studio/apps/drive/1EbyNi-vpeX1LO2KtjEObP-
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
-# line-sticker-aut

@@ -193,6 +193,10 @@ const PromptGenerator: React.FC<PromptGeneratorProps> = ({
         textOutlineInstruction = `文字邊框 (Text Outline)：🚫 保持文字本身顏色或使用深色細框 (Thin Dark Stroke)，不要添加粗白色邊框 (No thick white outline)，以免影響畫面。`;
     }
 
+    // Logic to avoid Green background for Stock themes which use Red/Green heavily
+    const isStockTheme = config.themeId === 'stock' || (themeObj?.label || '').includes('股票') || (themeObj?.label || '').includes('投資');
+    const bgColorInstruction = isStockTheme ? "純洋紅色 #FF00FF (Magenta)" : "純綠色 #00FF00";
+
     const prompt = `✅ ${total} 格角色貼圖集 (Sticker Grid)｜${hasReference ? '搭配角色設定圖 (With Ref)' : '全新創作 (New Creation)'}
 請生成一張包含 ${total} 個不同動作的角色貼圖集。
 
@@ -219,7 +223,7 @@ ${textOutlineInstruction}
 ${total} 格皆須為 不同動作與不同表情。
 
 [輸出格式]
-一張大圖，內含 ${rows} × ${cols} 的 ${total} 張貼圖。背景必須為 純綠色 #00FF00。
+一張大圖，內含 ${rows} × ${cols} 的 ${total} 張貼圖。背景必須為 ${bgColorInstruction}。
 ${config.usePadding ? '注意：每格貼圖周圍保留白色邊距，文字需有白邊。' : '注意：文字不要加粗白邊。'}
 `;
 
